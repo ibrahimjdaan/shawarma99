@@ -1,0 +1,637 @@
+[
+  {
+    "id": 2,
+    "title": "كلاسيك عادي",
+    "category": 1,
+    "price": 1.30,
+    "image": "Untitled design (9).png"
+  },
+  {
+    "id": 3,
+    "title": "مكسيكي حار",
+    "category": 1,
+    "price": 1.30,
+    "image": "Untitled design (10).png"
+  },
+  {
+    "id": 4,
+    "title": "دبس رمان",
+    "category": 1,
+    "price": 1.30,
+    "image": "Untitled design (11).png"
+  },
+  {
+    "id": 5,
+    "title": "جوسي جبنة",
+    "category": 1,
+    "price": 1.50,
+    "image": "Untitled design (12).png"
+  },
+  {
+    "id": 6,
+    "title": "صمون عراقي",
+    "category": 1,
+    "price": 0.90,
+    "image": "fd76acb47a97e2c57ec6a17575233a96b65b794b.webp"
+  },
+  {
+    "id": 7,
+    "title": "فرنسي",
+    "category": 1,
+    "price": 1.75,
+    "image": "Untitled design (13).png"
+  },
+  {
+    "id": 8,
+    "title": "وجبة كلاسيك",
+    "category": 2,
+    "price": 2,
+    "image": "Untitled design (15).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "عادي",
+        "price": 2
+      },
+      {
+        "id": 2,
+        "title": "سوبر",
+        "price": 2.65
+      },
+      {
+        "id": 3,
+        "title": "دبل",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "وجبة مكسيكي حار",
+    "category": 2,
+    "price": 2,
+    "image": "Untitled design (16).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "عادي",
+        "price": 2
+      },
+      {
+        "id": 2,
+        "title": "سوبر",
+        "price": 2.65
+      },
+      {
+        "id": 3,
+        "title": "دبل",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "وجبة مع دبس رمان",
+    "category": 2,
+    "price": 2,
+    "image": "Untitled design (17).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "عادي",
+        "price": 2
+      },
+      {
+        "id": 2,
+        "title": "سوبر",
+        "price": 2.65
+      },
+      {
+        "id": 3,
+        "title": "دبل",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "وجبة جوسي جبنة",
+    "category": 2,
+    "price": 2,
+    "image": "Untitled design (18).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "عادي",
+        "price": 2.40
+      },
+      {
+        "id": 2,
+        "title": "سوبر",
+        "price": 3.00
+      },
+      {
+        "id": 3,
+        "title": "دبل",
+        "price": 3.60
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "وجبة صمون عراقي",
+    "category": 2,
+    "price": 2,
+    "image": "publix-chicken-tenders-768x379.webp",
+    "options":[
+      {
+        "id": 1,
+        "title": "عادي",
+        "price": 2.40
+      },
+      {
+        "id": 2,
+        "title": "سوبر",
+        "price": 2.90
+      },
+      {
+        "id": 3,
+        "title": "دبل",
+        "price": 3.90
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "وجبة فرنسي سوبر",
+    "category": 2,
+    "price": 2.80,
+    "image": "2ece49dc-9e55-4499-b774-19b9acbeabfa6.jpg"
+  },
+  {
+    "id": 14,
+    "title": "زنجر 101",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled design (19).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "زنجر عادي",
+    "category": 3,
+    "price": 2,
+    "image": "anatolian_fire_burger-men.png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "زنجر Honey masterd",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled design (20).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "زنجر Buffalo",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled design (21).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "زنجر باربيكو",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled design (22).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "ستيك تشيز",
+    "category": 3,
+    "price": 2,
+    "image": "R.jpg",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "ستيك كريمة",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled design (23).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.25
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "زنجر كريمة",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled design (24).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.25
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "دجاج مع كريمة",
+    "category": 3,
+    "price": 2,
+    "image": "ساندوتش-الدجاج-بالجبن.jpg",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.25
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "دجاج كوردن بلو",
+    "category": 3,
+    "price": 2,
+    "image": "Untitled-1.jpg",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "دجاج فاهيتا",
+    "category": 3,
+    "price": 2,
+    "image": "OIP (1).jpg",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "دجاج فرانسسكو",
+    "category": 3,
+    "price": 2,
+    "image": "21d33bfeab62e8209e8d08893de76a7f_w750_h500.jpg",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "دجاج Dynamite",
+    "category": 3,
+    "price": 2,
+    "image": "png-transparent-hamburger-submarine-sandwich-hot-dog-breakfast-sandwich-pizza-chicken-curry-food-recipe-chicken-meat.png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.25
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.25
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "برغر 101",
+    "category": 4,
+    "price": 2,
+    "image": "Untitled design (25).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "برغر Honey masterd",
+    "category": 4,
+    "price": 2,
+    "image": "Untitled design (26).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "برغر فطر كريمة",
+    "category": 4,
+    "price": 2,
+    "image": "Untitled design (27).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "برغر Buffalo",
+    "category": 4,
+    "price": 2,
+    "image": "Untitled design (28).png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 2.00
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 3.00
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "برغر 101",
+    "category": 4,
+    "price": 2,
+    "image": "سكالوب.jpg",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 1.25
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 2.00
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "برغر لحمة",
+    "category": 4,
+    "price": 2,
+    "image": "png-clipart-hamburger-cheeseburger-chicken-sandwich-french-fries-sriracha-sauce-others-food-recipe-removebg-preview.png",
+    "options":[
+      {
+        "id": 1,
+        "title": "ساندوش",
+        "price": 1.25
+      },
+      {
+        "id": 2,
+        "title": "وجبة",
+        "price": 2.00
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "ساندوش هوت دوغ",
+    "category": 5,
+    "price": 1.50,
+    "image": "png-clipart-coney-island-hot-dog-chili-dog-chicago-style-hot-dog-fast-food-korean-catering-advertisement-food-recipe-removebg-preview.png"
+  },
+  {
+    "id": 34,
+    "title": "ساندوش حلوم",
+    "category": 5,
+    "price": 1.30,
+    "image": "269009292_9998714266.jpg"
+  },
+  {
+    "id": 35,
+    "title": "ساندوش تيركي",
+    "category": 5,
+    "price": 1.25,
+    "image": "OIP (2).jpg"
+  },
+  {
+    "id": 36,
+    "title": "صحن شاورما",
+    "category": 1,
+    "price": 2.00,
+    "image": "R (1).jpg"
+  },
+  {
+    "id": 37,
+    "title": "صحن فتة شاورما",
+    "category": 1,
+    "price": 2.50,
+    "image": "cover.jpg"
+  },
+  {
+    "id": 38,
+    "title": "صحن بطاطا و دجز",
+    "category": 6,
+    "price": 1.50,
+    "image": "بطاطا-ودجز.jpeg"
+  },
+  {
+    "id": 39,
+    "title": "ساندوش بطاطا",
+    "category": 6,
+    "price": 1.00,
+    "image": "pottato01.webp"
+  },
+  {
+    "id": 40,
+    "title": "كاسة بطاطا",
+    "category": 6,
+    "price": 1.00,
+    "image": "junk-food-french-fries-hamburger-pizza-restaurant-kebab-gyro-delivery-png-clipart-removebg-preview.png"
+  },
+  {
+    "id": 41,
+    "title": "Garlic",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (32).png"
+  },
+  {
+    "id": 42,
+    "title": "Shawarma 101",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (39).png"
+  },
+  {
+    "id": 43,
+    "title": "Buffalo",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (34).png"
+  },
+  {
+    "id": 44,
+    "title": "BBQ",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (37).png"
+  },
+  {
+    "id": 45,
+    "title": "Hony Master",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (36).png"
+  },
+  {
+    "id": 46,
+    "title": "Sweet & Sour",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (38).png"
+  },
+  {
+    "id": 47,
+    "title": "Hony Seed",
+    "category": 7,
+    "price": 0.25,
+    "image": "Untitled design (33).png"
+  }
+]

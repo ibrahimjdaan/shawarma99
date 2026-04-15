@@ -1,0 +1,31 @@
+.head-image{
+  height: 35vh;
+  width: 100%;
+  background-image: url('../images/Untitled design (7).png');
+  box-shadow: inset 0 0 0 99999px rgba(0, 0, 0, 0.15);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.btn-outline-pink{
+  border-color:#ff006b !important;
+  color:#ff006b;
+}
+.btn-outline-pink:hover{
+  background:#ff006b !important;
+  color:#FFF !important;
+}
+.btn-outline-pink:focus,
+.btn-outline-pink.focus {
+    box-shadow: 0 0 0 .2rem #ff006b7a;
+}
+body, .bg-red{
+  /* background: #ec4242 !important; */
+}
+.offers-item{
+  animation-name: added;
+  animation-duration: 0.8s;
+}
+@keyframes added {
+  0%   {rotate: 10deg;}
+  100% {rotate: 30deg;}
+}

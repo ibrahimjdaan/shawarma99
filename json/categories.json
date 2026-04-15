@@ -1,0 +1,44 @@
+[
+  {
+    "id": 2,
+    "title": "وجبات شاورما",
+    "main-category": true,
+    "image": "Untitled design (3).png"
+  },
+  {
+    "id": 1,
+    "title": "سندويش شاورما",
+    "main-category": true,
+    "image": "Untitled design (14).png"
+  },
+  {
+    "id": 3,
+    "title": "زنجر",
+    "main-category": true,
+    "image": "Untitled design (6).png"
+  },
+  {
+    "id": 4,
+    "title": "برجر",
+    "main-category": true,
+    "image": "Untitled design (8).png"
+  },
+  {
+    "id": 5,
+    "title": "أشي خفيف",
+    "main-category": true,
+    "image": "Untitled design (31).png"
+  },
+  {
+    "id": 6,
+    "title": "بطاطا",
+    "main-category": true,
+    "image": "Untitled design (29).png"
+  },
+  {
+    "id": 7,
+    "title": "صوص",
+    "main-category": true,
+    "image": "Untitled design (30).png"
+  }
+]
